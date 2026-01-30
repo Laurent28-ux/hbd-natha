@@ -1,10 +1,25 @@
 /* ===== MEDIA LIST ===== */
-// Ajustez les nombres selon vos fichiers réels
-const medias = [
-  ...Array.from({ length: 4 }, (_, i) => `assets/videos/${i + 1}.mp4`),
-  // Ajoutez les photos si vous en avez :
-  // ...Array.from({ length: 20 }, (_, i) => `assets/photos/${i + 1}.jpg`)
-];
+// Alternance photo/vidéo : photo 1, vidéo 1, photo 2, vidéo 2, etc.
+const medias = [];
+
+// Nombre de paires photo/vidéo disponibles
+const photosCount = 2;  // Vous avez 2 photos
+const videosCount = 8;  // Vous avez 7 vidéos
+
+// Créer l'alternance photo-vidéo
+const maxPairs = Math.max(photosCount, videosCount);
+
+for (let i = 1; i <= maxPairs; i++) {
+  // Ajouter la photo si elle existe
+  if (i <= photosCount) {
+    medias.push(`assets/photos/${i}.jpg`);
+  }
+  
+  // Ajouter la vidéo si elle existe
+  if (i <= videosCount) {
+    medias.push(`assets/videos/${i}.mp4`);
+  }
+}
 
 let index = 0;
 
