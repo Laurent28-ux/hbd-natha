@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Joyeux Anniversaire Natha</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font Awesome 6.5 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  >
+
+  <!-- Google Fonts (élégantes & modernes) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- FOND CINÉMATOGRAPHIQUE -->
+<div class="background-overlay"></div>
+
+<!-- MUSIQUE -->
+<audio id="music" src="assets/music.mp3" loop></audio>
+
+<!-- INTRO -->
+<section id="start" class="screen active">
+  <div class="card intro-card">
+
+    <i class="fa-solid fa-crown icon"></i>
+
+    <h1>Joyeux Anniversaire</h1>
+    <h2>Natha</h2>
+
+    <div class="divider"></div>
+
+    <p class="subtitle">23 ans d'élégance et de lumière</p>
+
+    <button class="primary-btn" onclick="start()">
+      <i class="fa-solid fa-play"></i>
+      Découvrir
+    </button>
+
+  </div>
+</section>
+
+<!-- VIEWER PHOTOS / VIDÉOS -->
+<section id="viewer" class="screen">
+  <div class="card viewer-card">
+
+    <div id="media-container" class="media-frame">
+      <!-- Média injecté en JavaScript -->
+    </div>
+
+    <div class="controls">
+      <button class="secondary-btn" onclick="next()">
+        Suivant
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+
+    <!-- Indicateur discret -->
+    <div id="progress"></div>
+
+  </div>
+</section>
+
+<!-- MESSAGE FINAL -->
+<section id="message" class="screen">
+  <div class="card message-card">
+
+    <div class="icons">
+      <i class="fa-solid fa-heart"></i>
+      <i class="fa-solid fa-gift"></i>
+    </div>
+
+    <!-- TEXTE MACHINE À ÉCRIRE -->
+    <p class="letter" id="typewriter"></p>
+
+  </div>
+</section>
+
+<!-- SCRIPT -->
+<script src="script.js"></script>
+</body>
+</html>
