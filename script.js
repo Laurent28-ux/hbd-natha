@@ -3,8 +3,8 @@
 const medias = [];
 
 // Nombre de paires photo/vidéo disponibles
-const photosCount = 2;  // Vous avez 2 photos
-const videosCount = 8;  // Vous avez 7 vidéos
+const photosCount = 4;  // Vous avez 4 photos
+const videosCount = 8;  // Vous avez 8 vidéos
 
 // Créer l'alternance photo-vidéo
 const maxPairs = Math.max(photosCount, videosCount);
@@ -64,6 +64,11 @@ function showMedia() {
       video.autoplay = true;
       video.muted = false;
       video.loop = false;
+      
+      // Passage automatique à la fin de la vidéo
+      video.onended = function() {
+        next();
+      };
       
       // Gestion d'erreur pour les vidéos manquantes
       video.onerror = function() {
